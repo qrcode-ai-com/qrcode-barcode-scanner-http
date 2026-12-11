@@ -2,26 +2,27 @@
   "schema": "qrscan-http-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "812c5802eb9d3ae317326dda662d79a6997e03f2"
+    "revision": "d5ecc168badfd1f82cee66f9a1891c1d30ff6634"
   },
   "files": {
     ".do/deploy.template.yaml": "bd3ff0f33dd1df634362957d31bea3b19e4e54b2322c01cbd899b89b20165421",
     ".dockerignore": "4bbfd46d0d8eac20ad67bb58205f37615347d076ef8691ec913415cadbe34e6f",
     ".github/workflows/test.yml": "b452c4e3cb8707b87545045693c6ae4abaf996a96abf4483734f85c3598707aa",
-    "Dockerfile": "5f201b2f0e759c4b8a72640a9c77b2c904471e5e328b38419ba7f24023d0e593",
+    "Dockerfile": "546bf234bdee6fed14b6d37fc7cb9d17b21541f570f258d351972f62440559e2",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "LICENSE-NOTES.md": "fcb308f3a6b42c1ea0ff1108be9dc0e31adb827d62fed80a2f21bad9e3c4f6e8",
-    "README.md": "358684fe65be3234a67a623edb6abe2548bdb3a2fd8119e40931df1a049fc120",
-    "licenses/engine-0.12.3/LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
-    "licenses/engine-0.12.3/THIRD-PARTY.md": "542c2d99262bf4215de4de3d7e1a6e8b065b934b61ccb650dd82d2c4f96a71ab",
+    "LICENSE-NOTES.md": "0ef7a335a15fd237dffdd7fbd2180505455578aefb5dcd7ce9df684bebba9ba4",
+    "README.md": "9c3ee57375b03d71e2c4e0d502616d9d588f70769d105ce13b6387985f0fb8cb",
+    "licenses/engine-0.13.0/LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
+    "licenses/engine-0.13.0/NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
+    "licenses/engine-0.13.0/THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
     "media/scan-report.png": "d6b2fd321ed11e5cfa3b1deb790018d6e88df3c57ac4f9262dc08f48415c4594",
     "media/upload-page.png": "77ca494ee1224accc6cc30427754b94c60bf30efea8ebf1e643afd48fed3922c",
-    "package-lock.json": "3dfc13f6fd70cb5199236ba1ad4e74f5f0eccfcf8a04bdfa3bba46a3156cd60d",
-    "package.json": "16c7b0bcb7874ba02211d1bfdb002e052b7352da89bff131ab35da22d3dcc322",
+    "package-lock.json": "89214662384cbb08085cbd174d7030940b2512ccd4f1124ca8617f0921b442d0",
+    "package.json": "0d56ee6180d1619831fb26040ac68940fa35260d6996489b87e125bdb4c3bebe",
     "render.yaml": "e8dac8160932358bb338bd53a1c97248b14e469658f7ec6e9ae90482e2e27956",
-    "server.mjs": "2030a1b3d3b44f8726caa1d7c0dec50d5ec78fad9b42562f3d09ef4a77663a16",
-    "test/consumer.mjs": "a78f51876419744466b384f6d371b7cc258b42338646f1f7101b665c97feeefa",
+    "server.mjs": "7cadfa8f618ed1666ca5c3b1b43ade68ec3352e14562885442fb5b215c5cd0ba",
+    "test/consumer.mjs": "b6fbee58da03075212db22cd6b2cfa9706d3d1b83adf92e462eed66435d7f2dc",
     "test/fixtures/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
-    "test/server.test.mjs": "e84fb8395e846f110d2304ff571eebdd50c35a041c1133c3db896d120f2fdc6c"
+    "test/server.test.mjs": "c0d41a63b656a2c0f038e3b27198bcf09434ba8f406f0d76238f2ba76a8cc9aa"
   }
 }
