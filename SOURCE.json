@@ -2,27 +2,28 @@
   "schema": "qrscan-http-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "d5ecc168badfd1f82cee66f9a1891c1d30ff6634"
+    "revision": "31cfa201275e104edf97aea0eb7379bdbbe7794b"
   },
   "files": {
     ".do/deploy.template.yaml": "bd3ff0f33dd1df634362957d31bea3b19e4e54b2322c01cbd899b89b20165421",
     ".dockerignore": "4bbfd46d0d8eac20ad67bb58205f37615347d076ef8691ec913415cadbe34e6f",
-    ".github/workflows/test.yml": "b452c4e3cb8707b87545045693c6ae4abaf996a96abf4483734f85c3598707aa",
-    "Dockerfile": "546bf234bdee6fed14b6d37fc7cb9d17b21541f570f258d351972f62440559e2",
+    ".github/workflows/test.yml": "8b5ce9149ad26897710fe6079fa3ca94feedddac8af716106a40f30e1f6cf3b5",
+    "Dockerfile": "da12d25e5651bb57a7a083c597a8e50943fdc977a1f5c6c5fe21c9ba1734dd97",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "LICENSE-NOTES.md": "0ef7a335a15fd237dffdd7fbd2180505455578aefb5dcd7ce9df684bebba9ba4",
-    "README.md": "9c3ee57375b03d71e2c4e0d502616d9d588f70769d105ce13b6387985f0fb8cb",
-    "licenses/engine-0.13.0/LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
-    "licenses/engine-0.13.0/NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
-    "licenses/engine-0.13.0/THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
-    "media/scan-report.png": "d6b2fd321ed11e5cfa3b1deb790018d6e88df3c57ac4f9262dc08f48415c4594",
-    "media/upload-page.png": "77ca494ee1224accc6cc30427754b94c60bf30efea8ebf1e643afd48fed3922c",
-    "package-lock.json": "89214662384cbb08085cbd174d7030940b2512ccd4f1124ca8617f0921b442d0",
-    "package.json": "0d56ee6180d1619831fb26040ac68940fa35260d6996489b87e125bdb4c3bebe",
+    "LICENSE-NOTES.md": "edd60c64088a9a606903f070502fae0bafff6fc0349eedfc72164c9df4510884",
+    "README.md": "5008de950ed9df6e6f81cb725e430a41ba3644045d6de305bd67476fa1d43c8a",
+    "licenses/engine-0.14.0/LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
+    "licenses/engine-0.14.0/NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
+    "licenses/engine-0.14.0/THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
+    "media/hero-dark.png": "a6b2220ac9168ab1da54e3f253afa51f902399472ffcffe2db613cb4f531ea40",
+    "media/hero-light.png": "981fabd806b91a6c057b0f00b6c79c6908a8295560f0f30a1f5153141f2b7518",
+    "media/upload-page.png": "33662b39a8a1f9dfc2fb594c835ba8e865ba6b2063c34ef7c8aedc00a666a183",
+    "package-lock.json": "a3eb9b7a27037eb3e3aedfbbe895ea94ba915e4ce013eeebe25f073168c7cd63",
+    "package.json": "0866da88163d3d411d32794b956f3125b862e33819138cfd174fec3bbe575874",
     "render.yaml": "e8dac8160932358bb338bd53a1c97248b14e469658f7ec6e9ae90482e2e27956",
-    "server.mjs": "7cadfa8f618ed1666ca5c3b1b43ade68ec3352e14562885442fb5b215c5cd0ba",
-    "test/consumer.mjs": "b6fbee58da03075212db22cd6b2cfa9706d3d1b83adf92e462eed66435d7f2dc",
+    "server.mjs": "e2ae9429da3bc65b72a52700cf00257bcf70a148aa96f502be5ab239826ac112",
+    "test/consumer.mjs": "2670a3ba7606e9949b17df099bfe376a943609c2bc8c6c78a2c336b380fdc84d",
     "test/fixtures/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
-    "test/server.test.mjs": "c0d41a63b656a2c0f038e3b27198bcf09434ba8f406f0d76238f2ba76a8cc9aa"
+    "test/server.test.mjs": "bff3da02b24708bcb34f18afcd073174ef4eb3d8d875a399cf912362b106e8cb"
   }
 }
