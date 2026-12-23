@@ -1,40 +1,11 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/hero-dark.png">
-    <img src="media/hero-light.png" alt="An image with a QR code and a Code 128 barcode sent to POST /scan, and the JSON answer with both texts: https://qrc-ai.com/76xMa and STOCK-4827" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0">
+    <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-light.jpg?v=49a6a7bb0f1f" alt="A market table photographed from above and the five codes the scanner read in it: a QR code on a pesto tag, a Data Matrix on a basil card, an Aztec code and a Code 128 on a receipt, and an EAN-13 on a lime sticker" width="100%">
   </picture>
 </p>
 
 # QR Code & Barcode Scanner HTTP service
-
-<!-- qrcode-ai-readme-actions:v2 -->
-
-### Ask AI
-
-[![ChatGPT](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/chatgpt-v2.svg)](https://chatgpt.com/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%20%28distribution%2Fhttp%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Claude](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/claude-v2.svg)](https://claude.ai/new?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%20%28distribution%2Fhttp%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Gemini](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/gemini-v2.svg)](https://gemini.google.com/)
-[![Grok](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/grok-v2.svg)](https://grok.com/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%20%28distribution%2Fhttp%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Perplexity](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/perplexity-v2.svg)](https://www.perplexity.ai/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%20%28distribution%2Fhttp%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Copilot](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/copilot-v2.svg)](https://copilot.com/)
-[![DeepSeek](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/deepseek-v2.svg)](https://chat.deepseek.com/)
-[![Meta AI](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/meta-ai-v2.svg)](https://www.meta.ai/)
-[![Qwen](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/qwen-v2.svg)](https://qwen.ai/)
-
-Choose an AI assistant to explain this destination using its public sources. Gemini opens gemini.google.com. Gemini, Copilot, DeepSeek, Meta AI and Qwen require pasting the prompt below; the other links include it in their URL. Sign-in or a manual paste may still be required. Check the answer against the documentation.
-
-<details>
-<summary>Copy the plain-text prompt</summary>
-
-Use the code block's copy control, or select its complete text, then paste it into your assistant.
-
-```text
-Help me understand QR Code & Barcode Scanner HTTP service (distribution/http/README.md) for QR Code & Barcode Scanner, the open-source scanner. Source documentation; publication is not implied. Provided README context (verify against the sources): Send an image to POST /scan and get back every QR code and barcode it holds, as JSON: the format, the exact text and the position of each code. The service is one small container that you run on your own server. Images are scanned in memory and never stored, and the service makes no outbound request. Read the public documentation below. Explain what this destination does, its documented installation or access steps, a minimal example if supported, prerequisites, limitations and license. Distinguish published packages from working source and preparation. Cite your sources; if a page is unavailable or a fact cannot be checked, say so. Do not invent installation commands, benchmark results or comparisons. Answer in my language. Public sources: https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/http/README.md https://qrcode-ai.com/en-US/qr-code-scanner https://qrcode-ai.com/en-US/barcode-scanner https://qrcode-ai.com/en-US/qr-code-scanner/docker https://qrcode-ai.com/en-US/barcode-scanner/docker https://qrcode-ai.com/en-US/qr-code-generator https://qrcode-ai.com/en-US/barcode-generator
-```
-
-</details>
-
-<!-- /qrcode-ai-readme-actions:v2 -->
 
 Send an image to `POST /scan` and get back every QR code and barcode it holds, as JSON: the format, the exact text and the position of each code. The service is one small container that you run on your own server. Images are scanned in memory and never stored, and the service makes no outbound request.
 
@@ -42,38 +13,70 @@ Send an image to `POST /scan` and get back every QR code and barcode it holds, a
 
 ```sh
 docker run --rm --read-only --cap-drop ALL --security-opt no-new-privileges \
-  --publish 127.0.0.1:8080:8080 ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http:0.1.7
+  --publish 127.0.0.1:8080:8080 ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http:0.1.8
 ```
 
-The image is public on the [GitHub Container Registry](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http) for Linux AMD64 and ARM64. It runs as an unprivileged user, writes no file and needs no database, no disk and no secret. There is no `latest` tag: name the version you deploy, or pin its exact bytes with `ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http@sha256:1208c5f523559258c9b5377b7345032966d3e7bd79cc6199b58fe201c37dde57`, the index of 0.1.7.
+The image is public on the [GitHub Container Registry](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http) for Linux AMD64 and ARM64. It runs as an unprivileged user, writes no file and needs no database, no disk and no secret. There is no `latest` tag: name the version you deploy, or pin its exact bytes with `ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http@sha256:b80f08d016109bb1e975034e85c441824d342752eface6d2f1e9d0f3c0764228`, the index of 0.1.8.
 
 ## Scan your first image
 
-Download a test label that holds a QR code and a Code 128 barcode, and send it:
+Download the photograph above, a market table with five codes on its labels, and send it:
 
 ```sh
-curl -fsSL -o label.png \
-  https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/v0.14.0/fixtures/symbology/mixed-code128-qr.png
-curl --data-binary @label.png -H 'content-type: image/png' 'http://localhost:8080/scan?mode=full' \
-  | jq -r '.detections[] | "\(.symbology)  \(.content.text)"'
+curl -fsSL -o market.jpg \
+  https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg
+curl --data-binary @market.jpg -H 'content-type: image/jpeg' 'http://localhost:8080/scan?mode=full' \
+  | jq -r '.detections[] | "\(.symbology) \(.content.text)"'
 ```
 
-It prints both values:
+All five come back in one answer:
 
 ```text
-qr_code  https://qrc-ai.com/76xMa
-code128  STOCK-4827
+qr_code https://qrcode-ai.com
+data_matrix CRATE-07
+aztec PAID 14.50
+ean13 2400612002405
+code128 48120612
 ```
 
 `jq` only shortens the answer here. The full report also gives the position of each code, a scannability score for the QR code, hints, and the time each step took. The [report reference](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/api/report.mdx) describes every field.
 
-A web form works too: `curl -F mode=full -F image=@label.png http://localhost:8080/scan`. Open `http://localhost:8080` in a browser to choose an image by hand.
+A web form works too: `curl -F mode=full -F image=@market.jpg http://localhost:8080/scan`. Open `http://localhost:8080` in a browser to choose an image by hand.
 
 <p align="center">
-  <img src="media/upload-page.png" alt="The page of the service in a browser: an image file is chosen, the full mode is selected, and a Scan button sends it" width="70%">
+  <img src="media/upload-page.webp" alt="The upload page of the QR code and barcode scan service, laid over the picture it is about to scan: a gig poster with a QR code. The file is chosen, the full mode is selected, and a Scan button sends it" width="100%">
 </p>
 
 Before you deploy anything, try the same engine in your browser with the [QR code scanner](https://qrcode-ai.com/en-US/qr-code-scanner) or the [barcode scanner](https://qrcode-ai.com/en-US/barcode-scanner). If you prefer a command in a container job to a running server, read the [QR code scanner Docker guide](https://qrcode-ai.com/en-US/qr-code-scanner/docker) and the [barcode scanner Docker guide](https://qrcode-ai.com/en-US/barcode-scanner/docker).
+
+<!-- qrcode-ai-readme-actions:v2 -->
+
+### Ask AI
+
+[![ChatGPT](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/chatgpt-v2.svg)](https://chatgpt.com/?q=How%20do%20I%20host%20this%20scan%20service%20myself%20and%20send%20it%20an%20image%20over%20HTTP%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Claude](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/claude-v2.svg)](https://claude.ai/new?q=How%20do%20I%20host%20this%20scan%20service%20myself%20and%20send%20it%20an%20image%20over%20HTTP%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Gemini](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/gemini-v2.svg)](https://gemini.google.com/)
+[![Grok](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/grok-v2.svg)](https://grok.com/?q=How%20do%20I%20host%20this%20scan%20service%20myself%20and%20send%20it%20an%20image%20over%20HTTP%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Perplexity](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/perplexity-v2.svg)](https://www.perplexity.ai/?q=How%20do%20I%20host%20this%20scan%20service%20myself%20and%20send%20it%20an%20image%20over%20HTTP%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20HTTP%20service%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Send%20an%20image%20to%20POST%20%2Fscan%20and%20get%20back%20every%20QR%20code%20and%20barcode%20it%20holds%2C%20as%20JSON%3A%20the%20format%2C%20the%20exact%20text%20and%20the%20position%20of%20each%20code.%20The%20service%20is%20one%20small%20container%20that%20you%20run%20on%20your%20own%20server.%20Images%20are%20scanned%20in%20memory%20and%20never%20stored%2C%20and%20the%20service%20makes%20no%20outbound%20request.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fdistribution%2Fhttp%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fdocker%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Copilot](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/copilot-v2.svg)](https://copilot.com/)
+[![DeepSeek](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/deepseek-v2.svg)](https://chat.deepseek.com/)
+[![Meta AI](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/meta-ai-v2.svg)](https://www.meta.ai/)
+[![Qwen](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/qwen-v2.svg)](https://qwen.ai/)
+
+ChatGPT, Claude, Grok and Perplexity open with a question about this page. For Gemini, Copilot, DeepSeek, Meta AI and Qwen, paste the prompt below. Sign-in may be required. Check the answer against the documentation.
+
+<details>
+<summary>Copy the plain-text prompt</summary>
+
+Use the code block's copy control, or select its complete text, then paste it into your assistant.
+
+```text
+How do I host this scan service myself and send it an image over HTTP? This is about QR Code & Barcode Scanner HTTP service, open source and published by QR Code AI. Provided README context (verify against the sources): Send an image to POST /scan and get back every QR code and barcode it holds, as JSON: the format, the exact text and the position of each code. The service is one small container that you run on your own server. Images are scanned in memory and never stored, and the service makes no outbound request. Read the public pages below first and cite them; if a page is unavailable or a fact cannot be checked, say so. Give me the shortest example that works and the output I should see, then the limits and the license. Do not invent installation commands, benchmark results or comparisons. Answer in my language. Public sources: https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/http/README.md https://qrcode-ai.com/en-US/qr-code-scanner https://qrcode-ai.com/en-US/barcode-scanner https://qrcode-ai.com/en-US/qr-code-scanner/docker https://qrcode-ai.com/en-US/barcode-scanner/docker https://qrcode-ai.com/en-US/qr-code-generator https://qrcode-ai.com/en-US/barcode-generator
+```
+
+</details>
+
+<!-- /qrcode-ai-readme-actions:v2 -->
 
 ## Choose a mode
 
@@ -83,7 +86,7 @@ Before you deploy anything, try the same engine in your browser with the [QR cod
 | `frame` | one camera frame among many, with no score | 80 ms |
 | `full` | a difficult image, or the full QR score | 4000 ms |
 
-When a budget stops a scan early, the report says so: `trace.budget_exhausted` is `true`. A scan of the test label takes 490 to 650 ms on a whole CPU of a CI runner, and about twice as long on half a CPU. On a small or busy server, set `QRSCAN_HTTP_BUDGET_SCALE` to give each mode more time.
+When a budget stops a scan early, the report says so: `trace.budget_exhausted` is `true`. A scan of the small test label in this repository takes 490 to 650 ms on a whole CPU of a CI runner, and about twice as long on half a CPU. A large photograph takes longer. On a small or busy server, set `QRSCAN_HTTP_BUDGET_SCALE` to give each mode more time.
 
 ## Routes and answers
 
@@ -138,9 +141,9 @@ This button starts your own copy on Railway in about a minute.
 | --- | --- | --- |
 | Render | `render.yaml`, a [Blueprint](https://render.com/docs/blueprint-spec) for one web service | `0.5c-512mb`, 7 USD a month prorated to the second. The free plan's 0.1 CPU is too slow: one scan takes 12 to 17 seconds |
 | DigitalOcean App Platform | `.do/deploy.template.yaml`, an [app spec](https://docs.digitalocean.com/products/app-platform/reference/app-spec/) | `apps-s-1vcpu-0.5gb`, 5 USD a month |
-| Railway | the [template](https://railway.com/deploy/iefzSa), which sets the port, the health check and the two variables | 1 vCPU and 0.5 GB; the 30-day trial runs it |
+| Railway | the [template](https://railway.com/deploy/iefzSa), which sets the port, the health check and the two variables | 1 vCPU and 0.5 GB, the size of the free plan: 5 USD of usage a month, no card |
 
-Prices were read on 21 November 2026; check the host's own page. After a deployment, judge your copy from outside with Node.js 22 or later. It sends the test label in every mode, then each kind of bad request, and must end with `all 18 checks passed`:
+Prices were read on 23 December 2026; check the host's own page. After a deployment, judge your copy from outside with Node.js 22 or later. It sends the test label in every mode, then each kind of bad request, and must end with `all 18 checks passed`:
 
 ```sh
 git clone https://github.com/qrcode-ai-com/qrcode-barcode-scanner-http
@@ -159,7 +162,7 @@ npm ci --omit=dev --ignore-scripts
 node server.mjs
 ```
 
-The one dependency is the scanner engine, `@qrcode-ai-com/qrcode-barcode-scanner` 0.14.0, with a native package for each platform. The lockfile pins each package by its sha512. To build the image yourself, run `docker build --tag qrscan-http .` at the root of that repository.
+The one dependency is the scanner engine, `@qrcode-ai-com/qrcode-barcode-scanner` 0.14.1, with a native package for each platform. The lockfile pins each package by its sha512. To build the image yourself, run `docker build --tag qrscan-http .` at the root of that repository.
 
 ## Test labels and phones
 
@@ -172,8 +175,8 @@ People who read labels by hand do not need this service. The [QR code scanner ap
 <p align="center">
   <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#supported-formats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-dark.gif?v=92fa0e8084df">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-light.gif?v=bdfe5fc5f9b3" alt="The code families the engine reads: QR codes, matrix and stacked codes such as Data Matrix, retail barcodes such as EAN-13, and other linear barcodes such as Code 128" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-dark.gif?v=5ff78a54fe52">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-light.gif?v=e1461b6e7066" alt="The code families the engine reads: QR codes, matrix and stacked codes such as Data Matrix, retail barcodes such as EAN-13, and other linear barcodes such as Code 128" width="100%">
     </picture>
   </a>
 </p>
@@ -191,15 +194,15 @@ To scan inside your own program instead of over HTTP, use the engine's packages 
 
 ## Upgrade
 
-Service 0.1.7 moves from the engine 0.13.0 to 0.14.0, on Node.js 26.15.1. The routes, the modes, the refusals, the limits and the port do not change. `versions.scanner` reads `0.14.0`; `versions.pipeline` stays 5 and `versions.score_contract` 6. Reports of GS1 codes can differ: an in-store number (a Restricted Circulation Number, such as a price-embedded EAN-13) now carries `restricted_circulation` and no `digital_link`, such a number inside a GS1 element string is reported as an issue, and a GS1 Digital Link may separate its query with `;`. The engine's [changelog](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/v0.14.0/CHANGELOG.md) lists every change.
+Service 0.1.8 moves from the engine 0.14.0 to 0.14.1. The routes, the modes, the refusals, the limits, the port and the reports do not change: `versions.scanner` reads `0.14.1`, and `versions.pipeline` stays 5 and `versions.score_contract` 6. Its base image is newer, with the same Node.js 26.15.1.
 
-Move to 0.1.7. On 21 December 2026, Trivy found three known vulnerabilities in the image 0.1.6: CVE-2026-143945 in Node.js 26.15.0 and CVE-2026-136270 in glibc, both high, and CVE-2026-146838 in glibc, medium. It found none in 0.1.7. From this version on, an image with any known vulnerability is not published.
+From 0.1.6 or earlier, move to 0.1.7 or later. On 21 December 2026, Trivy found three known vulnerabilities in the image 0.1.6 and none in 0.1.7: CVE-2026-143945 in Node.js 26.15.0 and CVE-2026-136270 in glibc, both high, and CVE-2026-146838 in glibc, medium. Since 0.1.7, an image with any known vulnerability is not published. The engine 0.14.0, which came with 0.1.7, changed the reports of some GS1 codes: an in-store number (a Restricted Circulation Number, such as a price-embedded EAN-13) carries `restricted_circulation` and no `digital_link`, such a number inside a GS1 element string is reported as an issue, and a GS1 Digital Link may separate its query with `;`. The engine's [changelog](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/CHANGELOG.md) lists every change.
 
 Reports are additive. Read unknown fields and unknown formats leniently, and an engine update does not break your client.
 
 ## Source and license
 
-The files of this folder are MIT. The image also holds the engine 0.14.0, under `MIT AND Apache-2.0`: its GS1 Barcode Syntax Dictionary and two reader parts derived from rxing keep their Apache-2.0 license, with their notices in `licenses/engine-0.14.0/`. Node.js and the base packages keep their own licenses. [LICENSE-NOTES.md](LICENSE-NOTES.md) lists every part and where its text is in the image.
+The files of this folder are MIT. The image also holds the engine 0.14.1, under `MIT AND Apache-2.0`: its GS1 Barcode Syntax Dictionary and two reader parts derived from rxing keep their Apache-2.0 license, with their notices in `licenses/engine-0.14.1/`. Node.js and the base packages keep their own licenses. [LICENSE-NOTES.md](LICENSE-NOTES.md) lists every part and where its text is in the image.
 
 Every answer names the source that served it, in the `X-Source-Code` header, at its exact commit. If you change the service and let others use it, point that link at your own source.
 
