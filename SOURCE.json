@@ -2,7 +2,7 @@
   "schema": "qrscan-http-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "86c74143baa2ef67e6a04e020a5452c8b28ab892"
+    "revision": "21d6eb1ddeb755514fd2cd2d2f359065f20cde9b"
   },
   "files": {
     ".do/deploy.template.yaml": "bd3ff0f33dd1df634362957d31bea3b19e4e54b2322c01cbd899b89b20165421",
@@ -11,7 +11,7 @@
     "Dockerfile": "f0c0303658c2505f468a50d67345751d80b3b4169ab669901cfebf3621cbb4cc",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "LICENSE-NOTES.md": "3d39cf92465630300c2bbe2c3118ac37875c8b501d4482b37b243b51123a3d50",
-    "README.md": "39f41e5470f6fe2f21dffe85d4face8b73eb9e2b5da89d58de0deda2b53e0e93",
+    "README.md": "f147288e64fbd35d32ee14772075ac133825bfc3194bf7d7f5e53b2aeb36680d",
     "licenses/engine-0.14.1/LICENSE-APACHE-2.0": "865b180617725f20be71aa305e82efaa8e56b3c6936d68089bc63cf91cb23087",
     "licenses/engine-0.14.1/NOTICE": "39e8aa37c1e1c88876437d0ac3aeb3e9b8e566f115edb73c344529242a7a6222",
     "licenses/engine-0.14.1/THIRD-PARTY.md": "131e194e4eb24521b45002b9e61d0097b05578aa07189d0d8a4547c214a7dcaf",
